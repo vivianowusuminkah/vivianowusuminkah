@@ -9,14 +9,17 @@ I have 10+ years of experience in technology risk and second line of defense wor
 - Turn regulatory, risk and compliance requirements into work that engineering and vendor teams deliver on schedule
 - Run governance for risk remediation, risk exceptions and executive reporting
 - Study and apply ISO/IEC 42001, ISO/IEC 27001, the NIST AI RMF and the EU AI Act
+- Learn GRC engineering: using software practices to build and run governance, risk and compliance
 
 ## Credentials
 
-AIGP (IAPP) | ISO/IEC 42001 Lead Auditor (Mastermind) | ISO/IEC 27001 Lead Auditor (Mastermind) | CGE-AUD and CGE-Foundations (GRC Engineering Club) | PMP | CSM
+AIGP (IAPP) | PMP | CSM | CGE-AUD and CGE-Foundations (GRC Engineering Club) | Passed the ISO/IEC 42001 and ISO/IEC 27001 Lead Auditor exams (Mastermind)
 
 ## Selected work
 
-**AI Governance Starter Kit** (in progress): one fictional AI use case taken through intake, risk classification, an ISO/IEC 42001 gap assessment, an impact assessment, a crosswalk to ISO/IEC 42001, the NIST AI RMF and the EU AI Act, and a risk register. All data is fictional.
+**[AI Governance Starter Kit](https://github.com/vivianowusuminkah/ai-governance-starter-kit)**: one fictional AI use case, a credit decision model at an online lender, taken through nine pieces: use case, intake form, risk classification, an ISO/IEC 42001 gap assessment, an impact assessment, a crosswalk to ISO/IEC 42001, the NIST AI RMF and the EU AI Act, a risk register, a lifecycle flow, and a governance layer (roles, data, fairness, security, delivery plan and a go-live decision). All data is fictional.
+
+**Next:** a small evidence layer, with synthetic evidence files and a script that checks them against selected controls, to practice GRC engineering.
 
 ## How I use AI
 
